@@ -1,0 +1,65 @@
+body {
+    background-image: url(kepek/hatterem3.jpg);
+}
+h1 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-bottom: solid 2px black;
+}
+
+h2 {
+    text-align: left;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    margin: 5px;
+}
+.szoveg{
+    margin: 10px;
+    padding: 15px;
+    text-align: justify;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.szoveg2{
+    text-align: justify;
+    margin: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 15px;
+}
+
+.szoveg3{
+    text-align: justify;
+    margin: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+
+#elefantkroki{
+    float: left;
+    padding: 2px;
+    border: 2px black solid;
+    margin: 5px;
+}
+
+#elefant{
+    float: right;
+    padding: 2px;
+    border: 2px black solid;
+    margin: 5px;
+}
+
+#saraselefant{
+    float: left;
+    padding: 3px;
+    border: 2px black solid;
+    margin: 5px;
+}
+
+.clear{
+    clear: both;
+}
+.fos{
+    background-color: white;
+    margin: 450px;
+}
